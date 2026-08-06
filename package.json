@@ -1,0 +1,24 @@
+{
+  "name": "react-view-transition-skeleton",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "npm@10.9.4",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b"
+  },
+  "dependencies": {
+    "react": "19.3.0-canary-7dfc7ccd-20260803",
+    "react-dom": "19.3.0-canary-7dfc7ccd-20260803"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.4",
+    "@vitejs/plugin-react": "6.0.5",
+    "typescript": "7.0.2",
+    "vite": "8.2.0"
+  }
+}
